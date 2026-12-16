@@ -29,6 +29,8 @@ Open **Settings → Credits** ([openrouter.ai/settings/credits](https://openrout
 - You can turn on **auto top-up** so you never hit a 402 in production.
 - Buying even a small amount of credits raises the daily limit on free models significantly.
 
+For a one-time top-up with USDT on TRON, [ROZO](https://checkout.rozo.ai/blog/pay-openrouter-with-usdt-trc20) is a third-party option. Check the network, total cost and credit amount before paying. Confirm the balance in OpenRouter. You do not need to share your API key.
+
 ## Step 3 — Create an API key
 
 Go to **Settings → API Keys** ([openrouter.ai/settings/keys](https://openrouter.ai/settings/keys)) → **Create Key**.
